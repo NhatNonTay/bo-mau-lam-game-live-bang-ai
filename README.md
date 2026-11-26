@@ -2,7 +2,7 @@
 
 Ba file mẫu đi kèm video hướng dẫn làm game live TikTok bằng AI (Claude) cho người mới hoàn toàn.
 
-Video: [dán link video YouTube ở đây]
+Video: https://youtu.be/q0SZW8WLuwg
 
 ## Gồm
 | File | Dùng để |
